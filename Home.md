@@ -1,1 +1,9 @@
-Welcome to the iOS-tech-set wiki!
+## 初衷
+
+> 每天2分钟，了解一个iOS开发的小知识
+
+## 小集
+
+## 团队
+
+## 贡献
