@@ -19,7 +19,7 @@
 * [Lefe_x](https://weibo.com/u/5953150140)
 * [Vong_HUST](https://weibo.com/VongLo) 
 * [故胤道长](https://weibo.com/soapyigu)
-* [_拿破仑的_风火轮_](https://weibo.com/u/2293476232)
+* [\_拿破仑的\_风火轮_](https://weibo.com/u/2293476232)
 * [南峰子_老驴](https://weibo.com/touristdiary)
 
 我们会定期扩大团队，希望能和更多优秀的小伙伴来一起做更多有意思的事。如果你有想法、有责任心、有较强的自学能力和意愿，当然对我们小团队有兴趣的话，可以联系[南峰子_老驴](http://weibo.com/touristdiary) ，一起来尝试一下能把这个知识小集做成什么样子。
