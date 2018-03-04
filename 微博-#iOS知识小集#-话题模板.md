@@ -4,7 +4,7 @@
 
 内容
 
-更多知识小集的内容，请查看：https://github.com/southpeak/iOS-tech-set/blob/master/README.md
+更多知识小集的内容，请查看：https://github.com/iOS-Tips/iOS-tech-set/blob/master/README.md
 
 @南峰子_老驴 @Lefe_x @Vong_HUST @高老师很忙 @故胤道长 @\_拿破仑的\_风火轮\_
 
