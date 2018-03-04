@@ -4,7 +4,7 @@
 
 内容
 
-更多知识小集的内容，请查看：https://github.com/iOS-Tips/iOS-tech-set/blob/master/README.md ，也可以关注我们的公众号 iOS-Tips 
+更多知识小集的内容，请查看：https://github.com/iOS-Tips/iOS-tech-set/blob/master/README.md ，也可以关注我们的公众号：iOS-Tips 
 
 @南峰子_老驴 @Lefe_x @Vong_HUST @高老师很忙 @故胤道长 @halohily
 
