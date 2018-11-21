@@ -6,7 +6,7 @@
 
 更多知识小集的内容，请查看：https://github.com/awesome-tips/iOS-Tips 。
 
-@南峰子_老驴 @Lefe_x @Vong_HUST @高老师很忙 @故胤道长 @halohily @KANGZUBIN @陈满iOS
+@南峰子_老驴 @Lefe_x @Vong_HUST @高老师很忙 @故胤道长 @halohily @KANGZUBIN
 
 # 内容要求
 
