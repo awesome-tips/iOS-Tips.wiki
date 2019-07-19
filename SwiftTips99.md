@@ -4,10 +4,9 @@
 ----------
 **作者**: [Lefe_x](https://weibo.com/u/5953150140)
 
-选自：swift-algorithm-club
+> 选自：swift-algorithm-club
 
 ```
-public class RBTreeNode<T: Comparable>: Equatable {
-}
+public class RBTreeNode<T: Comparable>: Equatable { }
 ```
 
